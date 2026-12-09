@@ -7,8 +7,8 @@ class Database
 
     private string $host = 'localhost';
     private string $dbname = 'mini_mvc';
-    private string $username = 'root';
-    private string $password = '';
+    private string $username = 'tasca_user';
+    private string $password = 'Tasca2026!';
 
     /** Evita crear connexions des de fora de la classe. */
     private function __construct()
