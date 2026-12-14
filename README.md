@@ -612,6 +612,6 @@ Els elements previstos per a l'entrega de la TASCA-02 són:
 
 ### Vídeo demostratiu
 
-
+https://youtu.be/jieBJvjOT-c
 
 ---
